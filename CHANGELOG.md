@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.9](https://github.com/shadanan/mediar/compare/v1.3.8...v1.3.9) - 2026-12-07
+
+### Other
+
+- *(deps)* update all dependencies ([#116](https://github.com/shadanan/mediar/pull/116))
+
 ## [1.3.8](https://github.com/shadanan/mediar/compare/v1.3.7...v1.3.8) - 2026-11-24
 
 ### Fixed
